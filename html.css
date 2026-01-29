@@ -1,0 +1,21 @@
+/* Tag Selector */
+p {
+    text-transform: capitalize;
+    border: 1px dashed aquamarine;
+}
+
+/* Class Selector */
+.red {
+    background-color: red;
+    font-size: 28px;
+}
+
+.tulisan-miring {
+    font-style: italic;
+}
+
+/* ID Selector */
+#huruf-besar {
+    text-transform: uppercase;
+    border: 2px solid;
+}
